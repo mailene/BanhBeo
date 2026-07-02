@@ -10,3 +10,8 @@ This repository documents everything I build while learning.
 - Learn Docker 
 - Build AI Agents 
 - Create production-quality GitHub projects
+
+## About Me
+
+Hello! my name is Mailene.
+I have experience in QA Automation using Provar and C# automation frameworks. My goal is to become an SDET and AI Engineer by building production-quality projects and sharing them on GitHub. This repository documents my learning journey.
